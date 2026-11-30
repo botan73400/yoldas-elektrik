@@ -1,12 +1,14 @@
 
 import Link from "next/link";
 
+const whatsappLink = "https://wa.me/905445857270";
+
 const contactItems = [
   {
-    icon: "☎",
-    label: "Telefon",
-    value: "0544 585 72 70",
-    href: "tel:+905445857270",
+    icon: "💬",
+    label: "WhatsApp",
+    value: "WhatsApp üzerinden bize yazın",
+    href: whatsappLink,
   },
   {
     icon: "📍",
@@ -44,8 +46,9 @@ export default function Iletisim() {
           </p>
 
           <Link
-            href="https://wa.me/905445857270"
+            href={whatsappLink}
             target="_blank"
+            rel="noopener noreferrer"
             className="mt-9 inline-flex rounded-full bg-orange-500 px-8 py-4 font-bold text-white transition hover:bg-orange-600"
           >
             WhatsApp ile Görüşün →
@@ -74,8 +77,8 @@ export default function Iletisim() {
                 <a
                   key={item.label}
                   href={item.href}
-                  target={item.label === "Adres" ? "_blank" : undefined}
-                  rel={item.label === "Adres" ? "noreferrer" : undefined}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="group flex items-start gap-5 rounded-3xl border border-green-900/10 bg-white/90 p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
                 >
                   <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-green-100 text-2xl">
@@ -106,8 +109,9 @@ export default function Iletisim() {
               </p>
 
               <Link
-                href="https://wa.me/905445857270"
+                href={whatsappLink}
                 target="_blank"
+                rel="noopener noreferrer"
                 className="mt-6 inline-flex rounded-full bg-orange-500 px-7 py-3 font-bold text-white transition hover:bg-orange-600"
               >
                 Mesaj Gönder →
@@ -144,10 +148,12 @@ export default function Iletisim() {
         </h2>
 
         <Link
-          href="tel:+905445857270"
+          href={whatsappLink}
+          target="_blank"
+          rel="noopener noreferrer"
           className="mt-8 inline-flex rounded-full bg-green-900 px-8 py-4 font-bold text-white transition hover:bg-green-800"
         >
-          Hemen Arayın: 0544 585 72 70
+          WhatsApp'tan Bize Ulaşın →
         </Link>
       </section>
     </>

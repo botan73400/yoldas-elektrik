@@ -11,6 +11,8 @@ const quickLinks = [
   { name: "İletişim", href: "/iletisim" },
 ];
 
+const whatsappLink = "https://wa.me/905445857270";
+
 export default function Footer() {
   return (
     <footer className="bg-[#102c20] text-white">
@@ -71,14 +73,12 @@ export default function Footer() {
           <div className="space-y-6">
             <div>
               <p className="mb-2 text-xs font-bold uppercase tracking-widest text-orange-400">
-                Telefon
+                WhatsApp
               </p>
-              <a
-                href="tel:+905445857270"
-                className="text-xl font-extrabold transition hover:text-orange-400"
-              >
-                0544 585 72 70
-              </a>
+              <p className="text-sm leading-7 text-white/65">
+                Projeniz hakkında bilgi almak ve bizimle iletişime geçmek için
+                WhatsApp üzerinden mesaj gönderebilirsiniz.
+              </p>
             </div>
 
             <div>
@@ -93,8 +93,9 @@ export default function Footer() {
             </div>
 
             <Link
-              href="https://wa.me/905445857270"
+              href={whatsappLink}
               target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center rounded-full bg-orange-500 px-7 py-3.5 text-sm font-extrabold text-white transition hover:-translate-y-1 hover:bg-orange-600"
             >
               WhatsApp'tan Yazın →
