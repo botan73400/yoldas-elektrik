@@ -379,11 +379,9 @@ export default function Home() {
           className="object-cover object-center"
         />
 
-        {/* Görsel katmanları */}
         <div className="absolute inset-0 bg-gradient-to-br from-[#102c20]/95 via-[#153b2a]/90 to-[#102c20]/80" />
         <div className="absolute inset-0 bg-gradient-to-t from-black/25 via-transparent to-transparent" />
 
-        {/* Dekoratif ışık alanları */}
         <div className="pointer-events-none absolute -left-32 top-0 h-96 w-96 rounded-full bg-orange-500/10 blur-3xl" />
         <div className="pointer-events-none absolute -right-32 bottom-0 h-96 w-96 rounded-full bg-green-300/10 blur-3xl" />
 
@@ -436,13 +434,15 @@ export default function Home() {
           <div className="mx-auto mt-16 grid max-w-2xl gap-5 border-t border-white/15 pt-8 sm:grid-cols-2">
             <div className="flex flex-col items-center gap-2">
               <span className="text-xs font-bold uppercase tracking-[0.18em] text-white/50">
-                Telefon
+                WhatsApp
               </span>
               <a
-                href="tel:+905445857270"
+                href="https://wa.me/905445857270"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="text-lg font-extrabold text-white transition hover:text-orange-300"
               >
-                0544 585 72 70
+                WhatsApp Üzerinden Yazın
               </a>
             </div>
 
