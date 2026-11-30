@@ -1,0 +1,44 @@
+
+@import "tailwindcss";
+
+:root {
+  --background: #f8f8ef;
+  --foreground: #173b2b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #e9efe2;
+  background-image:
+    linear-gradient(
+      rgba(248, 248, 239, 0.82),
+      rgba(248, 248, 239, 0.88)
+    ),
+    url("https://images.unsplash.com/photo-1509391366360-2e959784a276?w=2000");
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+::selection {
+  background: #f97316;
+  color: white;
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+}
